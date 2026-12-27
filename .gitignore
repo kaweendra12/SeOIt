@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-updated/
+out/
+
+# Office temporary lock files
+~$*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.log
